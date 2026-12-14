@@ -3,8 +3,12 @@
   
   Stay up-to-date with my latest projects in my pinned repositories and see what I know below. I have a passion for cloud-native technologies, homelabbing, and software development. 
   I aspire one day to be a Platform Engineer, Cloud Engineer, or Solutions Architect. All of these roles focus on customers/end-user experience, which is a perfect way to describe how I think.
+
+  I have over 3 years of relevant IT experience to pair with my degree, as well as an AWS associate certification to further prove my drive and passion for technology.
   
-  If you are reading this and have any opportunities, feel free to reach out and connect!
+  If you are reading this and have any opportunities, feel free to reach out and connect with me on LinkedIn!
+
+  
 ## Socials:
   [![Linkedin Logo](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tybennett24)
 
